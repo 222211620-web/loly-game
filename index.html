@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loly Game</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background-color: #000;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    /* اسم اللعبة فوق */
+    #gameTitle {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 26px;
+      font-weight: bold;
+      color: #ff00ff;
+      text-shadow: 0 0 8px #ff00ff;
+      animation: glow 1.5s infinite alternate;
+    }
+
+    /* النقاط */
+    #score {
+      position: absolute;
+      top: 50px;
+      left: 10px;
+      font-size: 20px;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff; }
+      to { text-shadow: 0 0 20px #ff00ff, 0 0 40px #ff00ff; }
+    }
+  </style>
+</head>
+<body>
+  <div id="gameTitle">🎮 Loly Game 🎮</div>
+  <div id="score">Score: 0</div>
+
+  <!-- مكتبة الرسم الثلاثي الأبعاد -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.min.js"></script>
+
+  <!-- كود اللعبة -->
+  <script src="game.js"></script>
+</body>
+</html>
